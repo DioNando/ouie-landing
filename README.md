@@ -4,6 +4,8 @@ Page de démonstration autour d'un casque audio en 3D : il se démonte au défil
 
 Vue 3, Three.js et GSAP. Le casque et les lettres sont générés par des scripts Python dans Blender. Le son est synthétisé par le navigateur, sans fichier audio.
 
+**[Voir la page](https://dionando.github.io/ouie-landing/)**
+
 ## Lancer
 
 ```
