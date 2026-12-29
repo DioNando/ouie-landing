@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env*
+# fichiers intermédiaires, refaits par les scripts de modele/
+modele/*.blend
+modele/*.blend1
+modele/*.glb
+modele/*.ttf
